@@ -1,2 +1,3 @@
-2026/01/26-08:25:16.550 1024 Creating DB C:\Users\benho\Documents\GitHub\game2a-26\Game2Proejct\Saved\webcache_6613\Default\Sync Data\LevelDB since it was missing.
-2026/01/26-08:25:16.556 1024 Reusing MANIFEST C:\Users\benho\Documents\GitHub\game2a-26\Game2Proejct\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/01/26-10:52:26.948 5590 Reusing MANIFEST C:\Users\benho\Documents\GitHub\game2a-26\Game2Proejct\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/01/26-10:52:26.987 5590 Recovering log #3
+2026/01/26-10:52:26.988 5590 Reusing old log C:\Users\benho\Documents\GitHub\game2a-26\Game2Proejct\Saved\webcache_6613\Default\Sync Data\LevelDB/000003.log 
